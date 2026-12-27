@@ -1,4 +1,4 @@
-## Unreleased
+## 1.3.0
 
 - Migrate the Android build to Built-in Kotlin: drop the `kotlin-android` plugin, the buildscript Kotlin Gradle Plugin and the explicit `kotlin-stdlib` dependency, and set the JVM target through `kotlin.compilerOptions`. Fixes Flutter's "plugins that apply Kotlin Gradle Plugin (KGP)" warning (#16).
 - Replace `jvmToolchain(17)` with Java/Kotlin bytecode target 17, so building no longer requires an exact JDK 17 installation.
